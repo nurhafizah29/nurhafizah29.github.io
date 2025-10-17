@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SMK AKL | Sekolah Akuntansi dan Keuangan Lembaga Modern</title>
+    <!-- Memuat Tailwind CSS untuk styling modern dan elegan -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Memuat Lucide Icons untuk ikon profesional -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@100..900&display=swap" rel="stylesheet">
+    <style>
+        /* Menggunakan font Inter secara default */
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f8fafc; /* light blue-gray background */
+        }
+        /* Kelas warna utama yang profesional (Navy/Cyan/Gold) */
+        .color-primary { background-color: #1e3a8a; } /* Navy Blue */
+        .color-accent { background-color: #06b6d4; } /* Cyan/Teal */
+        .text-accent { color: #06b6d4; }
+        .bg-secondary { background-color: #ffffff; }
+    </style>
+</head>
+<body class="text-gray-800">
+
+    <!-- 1. Header & Navigation -->
+    <header class="sticky top-0 z-50 shadow-lg bg-white/90 backdrop-blur-sm">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center py-4">
+                <!-- Logo Sekolah (AKL Banget) -->
+                <div class="flex items-center space-x-2">
+                    <span data-lucide="calculator" class="w-6 h-6 text-indigo-600"></span>
+                    <a href="#" class="text-2xl font-extrabold tracking-tight text-gray-900">
+                        <span class="text-indigo-600">AKL</span><span class="text-gray-800">PRO</span>
+                    </a>
+                </div>
+
+                <!-- Navigasi Desktop -->
+                <nav class="hidden md:flex space-x-8 text-sm font-medium">
+                    <a href="#profil" class="text-gray-700 hover:text-indigo-600 transition duration-150">Profil</a>
+                    <a href="#kurikulum" class="text-gray-700 hover:text-indigo-600 transition duration-150">Kurikulum</a>
+                    <a href="#prestasi" class="text-gray-700 hover:text-indigo-600 transition duration-150">Prestasi</a>
+                    <a href="#kontak" class="py-2 px-4 rounded-full color-accent text-white hover:bg-cyan-500 transition duration-150 shadow-md">Daftar Sekarang</a>
+                </nav>
+
+                <!-- Tombol Menu Mobile -->
+                <button id="mobile-menu-button" class="md:hidden p-2 rounded-md hover:bg-gray-100 transition duration-150">
+                    <span data-lucide="menu" class="w-6 h-6 text-gray-700"></span>
+                </button>
+            </div>
+        </div>
+        <!-- Menu Mobile (Tersembunyi) -->
+        <div id="mobile-menu" class="hidden md:hidden pb-4 transition-all duration-300 ease-in-out">
+            <div class="px-2 pt-2 pb-3 space-y-1 sm:px-3 flex flex-col items-center">
+                <a href="#profil" class="block w-full text-center py-2 text-base font-medium text-gray-700 hover:bg-gray-50 rounded-lg">Profil</a>
+                <a href="#kurikulum" class="block w-full text-center py-2 text-base font-medium text-gray-700 hover:bg-gray-50 rounded-lg">Kurikulum</a>
+                <a href="#prestasi" class="block w-full text-center py-2 text-base font-medium text-gray-700 hover:bg-gray-50 rounded-lg">Prestasi</a>
+                <a href="#kontak" class="block w-4/5 text-center mt-2 py-2 text-base font-medium rounded-full color-accent text-white shadow-md">Daftar Sekarang</a>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- 2. Hero Section - Modern & Impactful -->
+        <section class="color-primary pt-20 pb-24 text-white">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+                <span class="text-sm font-semibold uppercase text-cyan-300 tracking-wider mb-3 block">Jurusan Akuntansi & Keuangan Lembaga</span>
+                <h1 class="text-4xl sm:text-6xl font-extrabold tracking-tight mb-4">
+                    Mencetak <span class="text-yellow-400">Analis Keuangan</span> Masa Depan
+                </h1>
+                <p class="mt-4 max-w-3xl mx-auto text-xl text-gray-300">
+                    Kami hadir untuk membentuk profesional yang terampil dalam pembukuan digital, analisis laba rugi, dan perencanaan investasi.
+                </p>
+                <div class="mt-10 flex flex-col sm:flex-row justify-center space-y-4 sm:space-y-0 sm:space-x-6">
+                    <a href="#kurikulum" class="w-full sm:w-auto py-3 px-8 rounded-full text-lg font-semibold bg-yellow-500 text-gray-900 hover:bg-yellow-400 transition duration-150 shadow-lg">
+                        Lihat Program Studi
+                    </a>
+                    <a href="#profil" class="w-full sm:w-auto py-3 px-8 rounded-full text-lg font-semibold border-2 border-white text-white hover:bg-white hover:text-gray-900 transition duration-150">
+                        Tentang Kami
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- 3. Why Choose Us (Data-Driven Approach) -->
+        <section id="profil" class="py-16 sm:py-24 bg-gray-50">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="text-center mb-12">
+                    <h2 class="text-3xl font-bold text-gray-900">Mengapa Memilih SMK AKLPRO?</h2>
+                    <p class="mt-3 text-xl text-gray-600">Pendekatan kami adalah kolaborasi antara teori akuntansi solid dan teknologi finansial terkini.</p>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                    <!-- Feature 1: Digital First -->
+                    <div class="bg-white p-8 rounded-xl shadow-xl hover:shadow-2xl transition duration-300 border-t-4 border-indigo-600">
+                        <span data-lucide="tablet-smartphone" class="w-10 h-10 text-indigo-600 mb-4"></span>
+                        <h3 class="text-xl font-bold mb-3">Akuntansi Digital (A-DIGI)</h3>
+                        <p class="text-gray-600">Pembelajaran berbasis software akuntansi (MYOB, Zahir) dan *cloud computing*. Siap kerja di era 4.0.</p>
+                    </div>
+
+                    <!-- Feature 2: Certification -->
+                    <div class="bg-white p-8 rounded-xl shadow-xl hover:shadow-2xl transition duration-300 border-t-4 border-cyan-600">
+                        <span data-lucide="award" class="w-10 h-10 text-cyan-600 mb-4"></span>
+                        <h3 class="text-xl font-bold mb-3">Sertifikasi Kompetensi</h3>
+                        <p class="text-gray-600">Lulusan mendapatkan sertifikat profesi resmi LSP, meningkatkan daya saing global.</p>
+                    </div>
+
+                    <!-- Feature 3: Industry Link -->
+                    <div class="bg-white p-8 rounded-xl shadow-xl hover:shadow-2xl transition duration-300 border-t-4 border-yellow-600">
+                        <span data-lucide="briefcase" class="w-10 h-10 text-yellow-600 mb-4"></span>
+                        <h3 class="text-xl font-bold mb-3">Koneksi Industri Kuat</h3>
+                        <p class="text-gray-600">Program magang (PKL) di firma akuntansi, bank, dan perusahaan multinasional terkemuka.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 4. Kurikulum - Detailed & Organized -->
+        <section id="kurikulum" class="py-16 sm:py-24 bg-white">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="text-center mb-12">
+                    <h2 class="text-3xl font-bold text-gray-900">Fokus Kurikulum Inti</h2>
+                    <p class="mt-3 text-xl text-gray-600">Materi yang spesifik dan terarah untuk karir profesional.</p>
+                </div>
+                
+                <div class="bg-gray-50 rounded-xl p-6 md:p-12 shadow-inner border border-gray-100">
+                    <div class="grid grid-cols-1 lg:grid-cols-2 gap-10">
+                        <!-- Left: Core Modules -->
+                        <div>
+                            <h3 class="text-2xl font-bold mb-6 text-indigo-700 flex items-center">
+                                <span data-lucide="book-open" class="w-6 h-6 mr-2"></span> Modul Keahlian
+                            </h3>
+                            <ul class="space-y-4">
+                                <li class="flex items-start text-gray-700">
+                                    <span data-lucide="check-circle" class="w-5 h-5 text-green-500 mr-3 mt-1 flex-shrink-0"></span>
+                                    <div>
+                                        <p class="font-semibold">Akuntansi Keuangan Menengah (AKM)</p>
+                                        <p class="text-sm text-gray-500">Fokus pada PSAK dan pelaporan keuangan perusahaan skala besar.</p>
+                                    </div>
+                                </li>
+                                <li class="flex items-start text-gray-700">
+                                    <span data-lucide="check-circle" class="w-5 h-5 text-green-500 mr-3 mt-1 flex-shrink-0"></span>
+                                    <div>
+                                        <p class="font-semibold">Perpajakan (Brevet A & B)</p>
+                                        <p class="text-sm text-gray-500">Mempelajari PPh, PPN, dan administrasi pajak berbasis e-Faktur.</p>
+                                    </div>
+                                </li>
+                                <li class="flex items-start text-gray-700">
+                                    <span data-lucide="check-circle" class="w-5 h-5 text-green-500 mr-3 mt-1 flex-shrink-0"></span>
+                                    <div>
+                                        <p class="font-semibold">Audit Internal dan Kontrol</p>
+                                        <p class="text-sm text-gray-500">Memahami pencegahan *fraud* dan penerapan GCG (Good Corporate Governance).</p>
+                                    </div>
+                                </li>
+                            </ul>
+                        </div>
+                        
+                        <!-- Right: Career Paths -->
+                        <div>
+                            <h3 class="text-2xl font-bold mb-6 text-indigo-700 flex items-center">
+                                <span data-lucide="trending-up" class="w-6 h-6 mr-2"></span> Jalur Karir Lulusan
+                            </h3>
+                            <ul class="space-y-4">
+                                <li class="flex items-start text-gray-700">
+                                    <span data-lucide="dollar-sign" class="w-5 h-5 text-cyan-600 mr-3 mt-1 flex-shrink-0"></span>
+                                    <div>
+                                        <p class="font-semibold">Staf Keuangan & Pajak</p>
+                                        <p class="text-sm text-gray-500">Mampu bekerja di departemen finansial korporasi atau konsultan pajak.</p>
+                                    </div>
+                                </li>
+                                <li class="flex items-start text-gray-700">
+                                    <span data-lucide="banknote" class="w-5 h-5 text-cyan-600 mr-3 mt-1 flex-shrink-0"></span>
+                                    <div>
+                                        <p class="font-semibold">Teller & Customer Service Bank</p>
+                                        <p class="text-sm text-gray-500">Peluang karir langsung di industri perbankan dan lembaga keuangan lainnya.</p>
+                                    </div>
+                                </li>
+                                <li class="flex items-start text-gray-700">
+                                    <span data-lucide="bar-chart-3" class="w-5 h-5 text-cyan-600 mr-3 mt-1 flex-shrink-0"></span>
+                                    <div>
+                                        <p class="font-semibold">Analis Data Keuangan Junior</p>
+                                        <p class="text-sm text-gray-500">Memanfaatkan data untuk membuat keputusan bisnis yang strategis.</p>
+                                    </div>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 5. Prestasi & Data Pofessional -->
+        <section id="prestasi" class="py-16 sm:py-24 color-primary text-white">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="text-center mb-12">
+                    <h2 class="text-3xl font-bold text-white">Angka Keberhasilan Kami</h2>
+                    <p class="mt-3 text-xl text-gray-300">Data dan fakta yang membuktikan komitmen kami mencetak lulusan unggul.</p>
+                </div>
+
+                <div class="grid grid-cols-2 md:grid-cols-4 gap-8 text-center">
+                    <!-- Stat 1 -->
+                    <div class="p-4 rounded-xl">
+                        <p class="text-5xl font-extrabold text-yellow-400">92<span class="text-3xl">%</span></p>
+                        <p class="mt-2 text-sm md:text-lg font-semibold text-gray-200">Penyerapan Kerja Cepat</p>
+                    </div>
+                    <!-- Stat 2 -->
+                    <div class="p-4 rounded-xl">
+                        <p class="text-5xl font-extrabold text-yellow-400">100<span class="text-3xl">%</span></p>
+                        <p class="mt-2 text-sm md:text-lg font-semibold text-gray-200">Lulus Uji Kompetensi Nasional</p>
+                    </div>
+                    <!-- Stat 3 -->
+                    <div class="p-4 rounded-xl">
+                        <p class="text-5xl font-extrabold text-yellow-400">5+</p>
+                        <p class="mt-2 text-sm md:text-lg font-semibold text-gray-200">Juara Nasional LKS Akuntansi</p>
+                    </div>
+                    <!-- Stat 4 -->
+                    <div class="p-4 rounded-xl">
+                        <p class="text-5xl font-extrabold text-yellow-400">30+</p>
+                        <p class="mt-2 text-sm md:text-lg font-semibold text-gray-200">Mitra Industri Aktif</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 6. Testimonial - Kepercayaan Dunia Usaha -->
+        <section class="py-16 sm:py-24 bg-gray-50">
+            <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="bg-white p-8 md:p-12 rounded-xl shadow-2xl border-l-4 border-cyan-500">
+                    <span data-lucide="quote" class="w-8 h-8 text-cyan-500 mb-6"></span>
+                    <blockquote class="text-xl md:text-2xl font-light italic text-gray-700 leading-relaxed">
+                        "Lulusan SMK AKLPRO memiliki pondasi akuntansi yang kuat dan sangat cepat beradaptasi dengan sistem ERP perusahaan kami. Mereka langsung produktif sejak hari pertama."
+                    </blockquote>
+                    <div class="mt-8 flex items-center">
+                        <div class="h-12 w-12 rounded-full bg-gray-300 flex items-center justify-center mr-4">
+                            <!-- Placeholder Foto Profil -->
+                            <span data-lucide="user-check" class="w-6 h-6 text-gray-600"></span>
+                        </div>
+                        <div>
+                            <p class="font-bold text-gray-900">Bpk. Hendarman, S.E., M.Ak.</p>
+                            <p class="text-sm text-indigo-600">Head of Finance & Accounting, PT Sinergi Digital</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- 7. Footer - Contact & Link -->
+    <footer id="kontak" class="color-primary py-12">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-white">
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-8">
+                <!-- Kolom 1: Logo & Deskripsi -->
+                <div class="col-span-2 md:col-span-1">
+                    <div class="flex items-center space-x-2 mb-3">
+                        <span data-lucide="calculator" class="w-6 h-6 text-cyan-400"></span>
+                        <p class="text-xl font-extrabold">AKL<span class="text-cyan-400">PRO</span></p>
+                    </div>
+                    <p class="text-sm text-gray-300 mt-2">Pusat pendidikan kejuruan Akuntansi terbaik di kota Anda.</p>
+                </div>
+
+                <!-- Kolom 2: Tautan Cepat -->
+                <div>
+                    <h3 class="text-lg font-semibold mb-4 text-cyan-400">Tautan Cepat</h3>
+                    <ul class="space-y-2 text-sm">
+                        <li><a href="#profil" class="hover:text-cyan-200 transition duration-150">Visi & Misi</a></li>
+                        <li><a href="#kurikulum" class="hover:text-cyan-200 transition duration-150">Program PKL</a></li>
+                        <li><a href="#" class="hover:text-cyan-200 transition duration-150">Pendaftaran Online</a></li>
+                    </ul>
+                </div>
+
+                <!-- Kolom 3: Kontak Kami -->
+                <div>
+                    <h3 class="text-lg font-semibold mb-4 text-cyan-400">Hubungi Kami</h3>
+                    <ul class="space-y-2 text-sm text-gray-300">
+                        <li class="flex items-center"><span data-lucide="mail" class="w-4 h-4 mr-2"></span> info@aklpro.sch.id</li>
+                        <li class="flex items-center"><span data-lucide="phone" class="w-4 h-4 mr-2"></span> (021) 8080-1234</li>
+                        <li class="flex items-start"><span data-lucide="map-pin" class="w-4 h-4 mr-2 mt-1"></span> Jl. Jurnal Umum No. 5, Kota Akuntan</li>
+                    </ul>
+                </div>
+
+                <!-- Kolom 4: Sosial Media -->
+                <div>
+                    <h3 class="text-lg font-semibold mb-4 text-cyan-400">Ikuti Kami</h3>
+                    <div class="flex space-x-4">
+                        <a href="#" class="hover:text-cyan-200 transition duration-150"><span data-lucide="instagram" class="w-6 h-6"></span></a>
+                        <a href="#" class="hover:text-cyan-200 transition duration-150"><span data-lucide="twitter" class="w-6 h-6"></span></a>
+                        <a href="#" class="hover:text-cyan-200 transition duration-150"><span data-lucide="facebook" class="w-6 h-6"></span></a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="mt-10 pt-6 border-t border-gray-700 text-center">
+                <p class="text-sm text-gray-400">&copy; 2024 SMK AKLPRO. Hak Cipta Dilindungi.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Inisialisasi Lucide Icons
+        lucide.createIcons();
+
+        // JavaScript untuk Toggle Menu Mobile
+        const menuButton = document.getElementById('mobile-menu-button');
+        const mobileMenu = document.getElementById('mobile-menu');
+
+        menuButton.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+            const iconElement = menuButton.querySelector('span');
+            // Mengubah ikon dari Menu menjadi X (Close)
+            if (mobileMenu.classList.contains('hidden')) {
+                iconElement.setAttribute('data-lucide', 'menu');
+            } else {
+                iconElement.setAttribute('data-lucide', 'x');
+            }
+            lucide.createIcons();
+        });
+
+        // Menutup menu saat link di klik (agar lebih mobile friendly)
+        mobileMenu.querySelectorAll('a').forEach(link => {
+            link.addEventListener('click', () => {
+                mobileMenu.classList.add('hidden');
+                menuButton.querySelector('span').setAttribute('data-lucide', 'menu');
+                lucide.createIcons();
+            });
+        });
+    </script>
+
+</body>
+</html>
+
